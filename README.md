@@ -1,45 +1,56 @@
 # AI Competitor Intel
 
-A Python project for turning competitor landing-page information into a structured business-intelligence summary, with a Gemini-powered analysis workflow and a Streamlit demo.
+A Python project that turns publicly accessible competitor landing-page information into a structured business-intelligence summary, with a Gemini-powered analysis workflow and a Streamlit demo.
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge)](https://bharath-intel-scraper.streamlit.app)
 
 **Try the demo:** https://bharath-intel-scraper.streamlit.app
 
-> **Status:** This is a project/demo, not a guaranteed hosted commercial service. Check the app and repository before relying on its output. Availability and free-tier limits may change.
+> **Project status:** This is a demo, not a guaranteed hosted commercial service. Availability, model access, and third-party free-tier limits can change. Verify the current app before relying on it.
 
-## What it helps explore
-- Collecting publicly accessible competitor landing-page information
-- Organizing observations into a readable report
-- Using an LLM to help summarize positioning and messaging
-- Prototyping a repeatable competitor-research workflow
+## What it does
 
-Always respect target websites' terms, robots policies, rate limits, and applicable law. Do not bypass logins or access controls, and verify AI-generated conclusions.
+- Collects information from publicly accessible competitor landing pages
+- Organizes observations into a readable report
+- Uses an LLM to help summarize positioning and messaging
+- Demonstrates a repeatable competitor-research workflow
 
-## Quick start
+AI-generated conclusions are research leads, not verified facts. Check all findings before making business decisions.
+
+## Services you can request
+
+I can discuss separately scoped paid work based on this project:
+
+| Service | Possible deliverable |
+| --- | --- |
+| Competitor snapshot | A structured comparison of an agreed set of public websites |
+| Market messaging report | A summary of positioning, offers, audience signals, and messaging differences |
+| Setup assistance | Help installing and configuring the demo in your environment |
+| Customization | Agreed report fields, workflow changes, or business-specific output |
+
+Every engagement requires a written scope, delivery date, price, data-source agreement, and confirmation of any third-party costs before work starts. No service is included automatically with this public repository.
+
+**Request a quote:** [Open a project enquiry](https://github.com/Bharath200359/ai-competitor-intel/issues/new?title=Project%20enquiry%20-%20competitor%20research)
+
+In your enquiry, describe the business outcome and public website URLs. Do not post passwords, API keys, private customer information, or confidential documents in a public issue.
+
+## Run it locally
+
 ```bash
 git clone https://github.com/Bharath200359/ai-competitor-intel.git
 cd ai-competitor-intel
 pip install -r requirements.txt
 ```
 
-Configure the Gemini credential using the variable documented by the current code or sample environment file. Never commit API keys. Then follow the app's current run instructions in the repository. A Gemini API key and usage may be subject to provider limits or charges; check the provider's current terms before use.
-
-## Potential paid offers
-The public repository can help people evaluate the project. Possible paid services—only when separately agreed—include:
-- **Setup help:** configure the app in a customer's environment
-- **Competitor report:** prepare a one-off report for a defined set of public websites
-- **Customization:** adapt report fields and workflow to a small business's needs
-
-Scope, data sources, delivery time, price, and any third-party usage costs must be agreed before work begins. No paid service or report delivery is promised by simply using this repository.
-
-**Need a custom setup or report?** Open a GitHub issue with your requested outcome and public website URLs. Do not post credentials or private customer data.
+Configure the Gemini credential using the variable documented by the current code or sample environment file. Never commit API keys. Gemini API usage may be subject to provider limits or charges; check the provider's current terms before use.
 
 ## Responsible use
-- Treat AI-generated analysis as a starting point, not verified fact.
-- Respect website terms, rate limits, privacy, and copyright.
+
+- Respect website terms, robots policies, rate limits, privacy, copyright, and applicable law.
+- Do not bypass logins or access controls.
 - Keep credentials out of source control.
-- Confirm all findings before making business decisions.
+- Verify AI-generated findings before sharing or acting on them.
 
 ## License
+
 Review the repository's LICENSE file for the terms that apply to this code.
